@@ -1,0 +1,9 @@
+```
+import random
+
+answers = ['Yes', 'No', 'Maybe', 'Cannot predict now', 'Ask again later']
+
+index = random.randint(0, len(answers) - 1)
+
+print(answers[index])
+```
